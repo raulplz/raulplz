@@ -22,7 +22,7 @@ Estudio **Computer Science, Data Science & AI**. Me gusta entender los sistemas 
       <a href="https://github.com/raulplz/ZeroLayer"><img src="assets/p-zerolayer.svg" width="100%" alt="ZerØLayer: mi estética para Omarchy, en módulos reversibles: temas, Hyprland, GTK, pantalla de arranque y escritorio."></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/raulplz/ZeroAgents"><img src="assets/p-zeroagents.svg" width="100%" alt="ZeroAgents: panel de agentes de IA en local, en la terminal o en una app de escritorio (Tauri 2 + Leptos) sobre los mismos datos. En desarrollo."></a>
+      <a href="https://github.com/raulplz/ZeroAgents"><img src="assets/p-zeroagents.svg" width="100%" alt="ZeroAgents: Claude Code, Codex y OpenCode (también modelos locales) en un solo panel, en la terminal o en una app de escritorio. En desarrollo."></a>
     </td>
   </tr>
   <tr>

@@ -170,9 +170,9 @@ PROYECTOS = {
         "pantalla de arranque y escritorio.",
     ], "curl … | bash  ·  zerolayer uninstall"),
     "zeroagents": ("ZeroAgents", "rust · python", [
-        "Panel de agentes de IA en local, en",
-        "la terminal o en una app de escritorio",
-        "(Tauri 2 + Leptos) sobre los mismos datos.",
+        "Claude Code, Codex y OpenCode (también",
+        "modelos locales) en un solo panel, en la",
+        "terminal o en una app de escritorio.",
     ], "en desarrollo"),
     "cajon": ("en el cajón", "ideas", [
         "Un homelab que se apaga al acabar,",
